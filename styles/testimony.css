@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.testimony-section {
+    position: relative;
+    background: #fcfdfcf9;
+    padding: 4rem 2rem;
+    text-align: center;
+    overflow: hidden;
+}
+
+.decor-left {
+    position: absolute;
+    left: -1.5rem;
+    top: 0;
+    
+    width: 12rem;
+    height: auto;
+    object-fit: contain;
+    z-index: 1;
+    transform: rotate(127deg);
+}
+
+.testimony-heading {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #222;
+    margin-bottom: 3rem;
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 1rem;
+    z-index: 2;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif sans-serif;
+}
+
+.testimony-heading span {
+    content: "";
+    display: block;
+    height: 0.1rem;
+    width: 5rem;
+    background: #e8e0e0;
+}
+
+.testimony-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,
+    minmax(20rem, 1fr));
+    gap: 2rem;
+    justify-items: center;
+    position: relative;
+    z-index: 2;
+}
+.testimony-card {
+    background: #ffffff;
+    border-radius: 1rem;
+    padding: 2rem;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    max-width: 25rem;
+    text-align: left;
+}
+
+.testimony-card:hover {
+    transform: translateY(-0.5rem);
+    box-shadow: 0 1rem 1.5rem rgba(0, 0, 0, 0.15);
+}
+
+.stars img{
+    width: 6rem;
+    height: auto;
+    transition: transform 0.3s;
+}
+.stars img:hover {
+    transform: scale(1.05);
+}
+
+.date {
+    font-size: 1rem;
+    color: #777;
+    margin: 0.5rem 0 1rem;
+}
+
+.review {
+    font-size: 1rem;
+    color: #444;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+.client-info {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+.client-info h4 {
+    font-size: 1rem;
+    color: #222;
+}
+
+.client-info img {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 0.15rem solid #27ae60;
+}
+
+@media(max-width: 48rem) {
+    .testimony-heading span {
+        width: 3rem;
+    }
+    .testimony-card {
+        padding: 1.5rem;
+    }
+    .client-info img {
+        width: 2.5rem;
+        height: 2.5rem;
+    }
+    .decor-left {
+        position: absolute;
+        left: 1rem;
+        width: 7rem;
+        height: auto;
+        opacity: 0.9;
+    }
+}
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.applications-section {
+    position: relative;
+    background: #ffffff;
+    overflow: hidden;
+    padding: 6rem 2rem;
+}
+
+.background-color {
+    position: absolute;
+    width: 32rem;
+    margin-left: 11rem;
+    height: 20rem;
+    border-radius: 1rem;
+    z-index: 0;
+}
+
+.background-color.green {
+    background: #bfef9c;
+    top: 6rem;
+    left: 8rem;
+    z-index: 1;
+}
+
+.background-color.cream {
+    background: #efe49c;
+    top: 20rem;
+    left: 14rem;
+    z-index: 0;
+}
+
+.apps-cont {
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+    flex-wrap: wrap;
+    position: relative;
+    z-index: 1;
+}
+
+.phones-wrap {
+    position: relative;
+    flex: 1 1 20rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.apps-phone {
+    position: relative;
+    width: 30rem;
+    z-index: 3;
+    transition: transform 0.3s ease;
+}
+.apps-phone:hover {
+    transform: scale(1.05);
+}
+.texts {
+    flex: 1 1 20rem;
+    max-width: 28rem;
+}
+
+.texts h1 {
+    font-size: 2.6rem;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+}
+
+.texts p {
+    font-size: 1.2rem;
+    margin-bottom: 2.2rem;
+}
+
+.store-btn {
+    display: flex;
+    gap: 1.2rem;
+    flex-wrap: wrap;
+}
+
+.store-btns {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    background: #000000e9;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 0.81rem 1.6rem;
+    border-radius: 0.9rem;
+    transition: transform 0.3s ease;
+}
+
+.store-btns:hover {
+    transform: scale(1.05);
+}
+
+.store-btns img {
+    width: 2.1rem;
+    height: auto;
+}
+
+.store-btns span{
+    font-size: 0.9rem;
+    line-height: 1.2;
+}
+
+@media(max-width: 48rem) {
+    .apps-cont {
+        flex-direction: column;
+        align-items: center;
+    }
+    .background-color {
+        display: none;
+    }
+    .texts{
+        order: 1;
+        max-width: 100%;
+        text-align: center;
+    }
+    .texts h1 {
+        font-size: 2rem;
+        align-items: center;
+    }
+    .phones-wrap img{
+        width: 15rem;
+    }
+    .store-btn {
+       justify-content: center;
+       align-items: center;
+       text-align: center;
+    }
+}
+

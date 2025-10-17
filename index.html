@@ -3,9 +3,524 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Grocify Design</title>
+    <link rel="stylesheet" href="./styles/style.css">
+    <link rel="stylesheet" href="./styles/navbar.css">
+    <link rel="stylesheet" href="./styles/hero.css">
+    <link rel="stylesheet" href="./styles/why-best.css">
+    <link rel="stylesheet" href="./styles/grocery-section.css">
+    <link rel="stylesheet" href="./styles/shopping-section.css">
+    <link rel="stylesheet" href="./styles/testimony.css">
+     <link rel="stylesheet" href="./styles/apps.css">
+     <link rel="stylesheet" href="./styles/footer.css">
+
 </head>
 <body>
+    <header class="navbar">
+        <div class="right-side">
+            <h1  class="logo" id="logo">Grocify</h1>
+        <div class="search-bar" id="searchBar">
+            <input type="text" placeholder="Search">
+            <button>
+                <img src="./images/search-button.png" alt="Search icon">
+            </button>
+        </div>
+        </div>
+        <nav class="nav-links" id="navLinks">
+            <button class="nav-close" id="navClose">&times;</button>
+        <ul>
+            <a href="#" class="home">Home</a>
+            <a href="#" class="about-nav">About</a>
+            <a href="#" class="contact-nav">Contact</a>
+            <a href="#" class="cart">
+                <img src="./images/cart.png" alt="Cart icon">
+            <span id="cart-count">0</span></a>
+            <a href="#" class="login">Log In</a>
+            <a href="#" class="register">Register</a>
+        </ul>
+        </nav>
+        <button class="nav-toggle" id="navToggle">&#9776;</button>
+    </header>
+    <div id="contactModal" class="contact-modal">
+  <div class="contact-content">
+    <button class="contact-close" id="contactClose">&times;</button>
+    <h2>Contact Us</h2>
+    <p>We’d love to hear from you! Fill out the form below and our team will get back to you soon.</p>
     
+    <form id="contactForm" class="contact-form">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit" class="send-btn">Send Message</button>
+    </form>
+  </div>
+</div>
+
+<!-- LOGIN MODAL -->
+<div class="login-modal" id="loginModal">
+  <div class="login-content">
+    <button class="login-close" id="loginClose">&times;</button>
+    <h2>Log In</h2>
+    <form id="loginForm" class="login-form">
+      <input type="text" placeholder="Email or Username" required>
+      <input type="password" placeholder="Password" required>
+      <button type="submit" class="login-btn">Log In</button>
+      <a href="#" class="forgot-password">Forgot Password?</a>
+    </form>
+  </div>
+</div>
+
+<!-- REGISTER MODAL -->
+<div class="register-modal" id="registerModal" aria-hidden="true">
+  <div class="register-content">
+    <button class="register-close" id="registerClose" aria-label="Close">&times;</button>
+    <h2>Create an Account</h2>
+    <p>Join Grocify — create your account to start shopping faster.</p>
+
+    <form id="registerForm" class="register-form" autocomplete="off">
+      <input type="text" id="reg-name" placeholder="Full Name" required />
+      <input type="email" id="reg-email" placeholder="Email" required />
+      <input type="password" id="reg-password" placeholder="Password" required />
+      <input type="password" id="reg-confirm" placeholder="Confirm Password" required />
+      <label style="font-size:.9rem; display:flex; gap:.5rem; align-items:center;">
+        <input type="checkbox" id="reg-terms" /> <span>I agree to the Terms of Service</span>
+      </label>
+      <button type="submit" class="register-btn">Register</button>
+
+      <p style="margin-top:1rem;">
+        Already have an account?
+        <a href="#" id="openLoginFromRegister" class="open-login-link">Log In</a>
+      </p>
+    </form>
+  </div>
+</div>
+    <section class="hero">
+        <img src="./images/white-line.png" alt="white vector line"
+        class="vector white-line">
+        <img src="./images/yellow-line.png" alt="yellow vector line"
+        class="vector yellow-line">
+        <div class="hero-content">
+            <h1>
+                Buy your groceries and <br>have it delivered<br> 
+                to your doorstep with<br>ease.
+            </h1></div>
+        <div class="hero-images">
+               <img src="./images/hero-bg.png" alt="groceries" class="bg-img">
+            <img src="./images/hero-image.png" alt="hero-basket" class="main-img">
+        </div>    
+    </section>
+    <section class="why-best">
+        <div class="why-container">
+            <div class="why-left">
+            <img src="./images/rec.png" alt="background"
+            class="why-bg">
+                <img src="./images/delivery guy.png" alt="delivery-guy" class="why-main">
+            </div>
+            <div class="why-right">
+                <h2 class="why-title">Why We Are The<br> Best?</h2>
+                <ul class="features">
+                    <li><img src="./images/green-point.png" alt="">We serve you the 
+                    best of fresh, nutrient-rich and healthy groceries</li>
+                    <li> <img src="./images/yellow-point.png" alt="">Swift Delivery</li>
+                    <li><img src="./images/green-point.png" alt="">Great Refund Policy</li>
+                    <li> <img src="./images/yellow-point.png" alt="">Wide coverage map</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <section class="flash-sales">
+        <h3>Flash Sales</h3>
+        <div class="countdown">
+            <div><span>02</span>DAYS</div>
+            <div><span>14</span>HOURS</div>
+            <div><span>26</span>MINS</div>
+        </div>
+        <div class="card-container" id="flash-cards">
+            <button class="arrow left" id="left-arrow">&#10094;</button>
+            <div class="card">
+                <img src="./images/pork.jpg" alt="pork">
+                <div class="card-header">
+                    <h4>Pork</h4>
+                    <span class="old">GHS2000.00</span>
+                </div>
+                <p class="price">
+                    <span class="new">GHS1000.00/kg</span>
+                </p>
+                <button class="add-cart" data-name="Pork" data-price="1000">
+                    <img src="./images/plus.png" alt="plus"></button>
+            </div>
+            <div class="card">
+                <img src="./images/spinach.jpg" alt="spinach">
+                <div class="card-header">
+                    <h4>Spinach</h4>
+                    <span class="old">GHS2000.00</span>
+                </div>
+                <p class="price">
+                    <span class="new">GHS1600.00/kg</span>
+                </p>
+                <button class="add-cart" data-name="spinach" data-price="1600">
+                    <img src="./images/plus.png" alt="plus"></button>
+            </div>
+            <div class="card">
+                <img src="./images/beef.jpg" alt="beef">
+                <div class="card-header">
+                    <h4>Beef Meat</h4>
+                    <span class="old">GHS2000.00</span>
+                </div>
+                <p class="price">
+                    <span class="new">GHS1000.00/kg</span>
+                </p>
+                <button class="add-cart" data-name="beef" data-price="1000">
+                    <img src="./images/plus.png" alt="plus"></button>
+            </div>
+            <div class="card">
+                <img src="./images/apple.jpg" alt="apple">
+                <div class="card-header">
+                    <h4>Apple</h4>
+                    <span class="old">GHS2000.00</span>
+                </div>
+                <p class="price">
+                    <span class="new">GHS1000.00/kg</span>
+                </p>
+                <button class="add-cart" data-name="apple" data-price="1000">
+                    <img src="./images/plus.png" alt="plus"></button>
+            </div>
+            <div class="card">
+                <img src="./images/cocacola.jpg" alt="cocacola">
+                <div class="card-header">
+                    <h4>Coca Cola</h4>
+                    <span class="old">GHS500.00</span>
+                </div>
+                <p class="price">
+                    <span class="new">GHS475.00/kg</span>
+                </p>
+                <button class="add-cart" data-name="cocacola" data-price="1000">
+                    <img src="./images/plus.png" alt="plus"></button>
+            </div>
+            <div class="card">
+                <img src="./images/rice.jpg" alt="rice">
+                <div class="card-header">
+                    <h4>Bag of Rice</h4>
+                    <span class="old">GHS50000.00</span>
+                </div>
+                <p class="price">
+                    <span class="new">GHS25000.00/kg</span>
+                </p>
+                <button class="add-cart" data-name="rice" data-price="1000">
+                    <img src="./images/plus.png" alt="plus">
+
+                </button>
+            </div>
+            <button class="arrow right" id="right-arrow">&#10095;</button>
+        </div>
+        <div class="view-all">
+            <button id="view-all">VIEW ALL</button>
+        </div>
+        
+    </section>
+
+    <section class="grocery-section">
+        <div class="section-header">
+            <h2 class="section-title">Enjoy your favorite<br> grocery items</h2>
+            <img src="./images/grapes.png" alt="Grapes" class="decor-image">
+        </div>
+        <div class="category-header">
+            <h3>Shop by category</h3>
+        </div>
+        
+        <div class="category-slider">
+            <button class="arrows left">&#10094;</button>
+            <div class="categories">
+                <div class="category-card">
+                    <img src="./images/vegetables.jpg" alt="veg">
+                    <p>Vegetables</p></div>
+                    <div class="category-card">
+                    <img src="./images/beverages.jpg" alt="bev">
+                    <p>Beverages</p></div>
+                    <div class="category-card">
+                    <img src="./images/pasta.jpg" alt="pasta">
+                    <p>Noodles/Pasta</p></div>
+                    <div class="category-card">
+                    <img src="./images/fruits.jpg" alt="fruits">
+                    <p>Fruits</p></div>
+                    <div class="category-card">
+                    <img src="./images/frozen-foods.jpg" alt="foods">
+                    <p>Frozen food</p></div>
+            </div>
+            <button class="arrows right">&#10095;</button>
+        </div>
+        <div class="view-alls">
+            <button>VIEW ALL</button>
+        </div>
+    </section>
+
+    <section class="shop-section">
+        <h2 class="shop-heading">GROCERY DISPLAY</h2>
+        <div class="shop-grid"> 
+            <div class="shop-card" data-name="Milo"
+            data-price="1000"><img src="./images/milo.png" alt="Milo">
+             <h4>Milo</h4>
+            <p>GHS1000.00</p>
+            <div class="qty-box">
+                <button class="btn-minus">-</button>
+                <span class="qty-count">0</span>
+                <button class="btn-plus">+</button>
+            </div>
+            <button class="btn-cart">
+                <img src="./images/carts.png" alt="carts">Add to cart</button>
+        </div>
+
+        <div class="shop-card" data-name="Tomatoes"
+            data-price="500"><img src="./images/tomatoes.png" alt="tomatoes">
+            <h4>Tomatoes</h4>
+            <p>GHS500.00</p>
+            <div class="qty-box">
+                <button class="btn-minus">-</button>
+                <span class="qty-count">0</span>
+                <button class="btn-plus">+</button>
+            </div>
+            <button class="btn-cart">
+                <img src="./images/carts.png" alt="carts">Add to cart</button>
+        </div>
+
+        <div class="shop-card" data-name="Chicken"
+            data-price="1500"><img src="./images/chicken.png" alt="chicken">
+            <h4>Chicken</h4>
+            <p>GHS1500.00</p>
+            <div class="qty-box">
+                <button class="btn-minus">-</button>
+                <span class="qty-count">0</span>
+                <button class="btn-plus">+</button>
+            </div>
+            <button class="btn-cart">
+                <img src="./images/carts.png" alt="carts">Add to cart</button>
+        </div>
+        <div class="shop-card" data-name="Cornflakes"
+            data-price="1700"><img src="./images/corn-flakes.jpg" alt="flakes">
+            <h4>Cornflakes</h4>
+            <p>GHS1700.00</p>
+            <div class="qty-box">
+                <button class="btn-minus">-</button>
+                <span class="qty-count">0</span>
+                <button class="btn-plus">+</button>
+            </div>
+            <button class="btn-cart">
+                <img src="./images/carts.png" alt="carts">Add to cart</button>
+        </div>
+        <div class="shop-card" data-name="Watermelon"
+            data-price="1300"><img src="./images/melon.jpg" alt="melon">
+            <h4>Watermelon</h4>
+            <p>GHS1300.00</p>
+            <div class="qty-box">
+                <button class="btn-minus">-</button>
+                <span class="qty-count">0</span>
+                <button class="btn-plus">+</button>
+            </div>
+            <button class="btn-cart">
+                <img src="./images/carts.png" alt="carts">Add to cart</button>
+        </div>
+
+        <div class="shop-card" data-name="Banana"
+            data-price="1700"><img src="./images/banana.jpg" alt="banana">
+            <h4>Banana</h4>
+            <p>GHS2500.00</p>
+            <div class="qty-box">
+                <button class="btn-minus">-</button>
+                <span class="qty-count">0</span>
+                <button class="btn-plus">+</button>
+            </div>
+            <button class="btn-cart">
+                <img src="./images/carts.png" alt="carts">Add to cart</button>
+        </div>
+
+        <div class="shop-card" data-name="Yam-flour"
+            data-price="1700"><img src="./images/yam-flour.png" alt="flour">
+            <h4>Yam Flour</h4>
+            <p>GHS5500.00</p>
+            <div class="qty-box">
+                <button class="btn-minus">-</button>
+                <span class="qty-count">0</span>
+                <button class="btn-plus">+</button>
+            </div>
+            <button class="btn-cart">
+                <img src="./images/carts.png" alt="carts">Add to cart</button>
+        </div>
+
+        <div class="shop-card" data-name="Fishes"
+            data-price="4500"><img src="./images/fishes.jpg" alt="fishes">
+            <h4>Fishes</h4>
+            <p>GHS4500.00</p>
+            <div class="qty-box">
+                <button class="btn-minus">-</button>
+                <span class="qty-count">0</span>
+                <button class="btn-plus">+</button>
+            </div>
+            <button class="btn-cart">
+                <img src="./images/carts.png" alt="carts">Add to cart</button>
+        </div>
+
+        <div class="shop-card" data-name="Grapez"
+            data-price="800"><img src="./images/Grapez.jpg" alt="grapez">
+            <h4>Grapes</h4>
+            <p>GHS800.00</p>
+            <div class="qty-box">
+                <button class="btn-minus">-</button>
+                <span class="qty-count">0</span>
+                <button class="btn-plus">+</button>
+            </div>
+            <button class="btn-cart">
+                <img src="./images/carts.png" alt="carts">Add to cart</button>
+        </div>
+
+        <div class="shop-card" data-name="Fish-fillets"
+            data-price="800"><img src="./images/fish-fillets.png" alt="fillets">
+            <h4>Fish fillets</h4>
+            <p>GHS300.00</p>
+            <div class="qty-box">
+                <button class="btn-minus">-</button>
+                <span class="qty-count">0</span>
+                <button class="btn-plus">+</button>
+            </div>
+            <button class="btn-cart">
+                <img src="./images/carts.png" alt="carts">Add to cart</button>
+        </div>
+        <div class="see-more-wrap">
+            <button class="btn-see" id="see-more">See more</button>
+        </div>
+    </section>
+    
+    <section class="testimony-section">
+        <img src="./images/grape.png" alt="grape"
+        class="decor-left">
+        <h2 class="testimony-heading">
+            <span></span>Happy Clients<span></span></h2>
+            <div class="testimony-grid">
+                <div class="testimony-card">
+                    <div class="stars">
+                        <img src="./images/stars.png" alt="stars" />
+                </div>
+                <p class="date">May 15, 2022</p>
+                <p class="review">
+                    Everything was great, super quick<br> delivery, great packaging,
+                    attention to</br> detail and very helpful staff. Thank you<br> very much.
+                </p>
+                <div class="client-info">
+                    <img src="./images/T1.png" alt="T1" />
+                    <h4>Robez Etabee</h4>
+                </div>
+                </div>
+                <div class="testimony-card">
+                    <div class="stars">
+                        <img src="./images/stars.png" alt="stars" />
+                    </div>
+                        <p class="date"> May 19, 2022</p>
+                        <p class="review">
+                            Great, super quick delivery, great<br> services, good attention to
+                            detail and<br> very helpful staff. Thank you grosa
+                        </p>
+                        <div class="client-info">
+                            <img src="./images/T2.png" alt="T2" />
+                            <h4>Jekins Pheobe</h4>
+                        </div>
+                    </div>
+                </div>
+    </section>
+
+    <section class="applications-section">
+        <div class="background-color green"></div>
+        <div class="background-color cream"></div>
+        <div class="apps-cont">
+            <div class="phones-wrap">
+                <img src="./images/apps.png" alt="apps" class="apps-phone">
+            </div>
+            <div class="texts">
+                <h1>Download Our <br>Mobile App</h1>
+                <p>Simple and efficient to use!</p>
+                <div class="store-btn">
+                    <a href="#" class="store-btns">
+                        <img src="./images/Iphone.png" alt="Iphone">
+                        <span>Download on the <br><fit>Apple store</fit></span>
+                    </a>
+                    <a href="#" class="store-btns">
+                        <img src="./images/playstore.png" alt="playstore">
+                        <span>Download on the<br><fit>Google playstore</fit></span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-box">
+            <div class="footer-straight">
+                <h2 class="footer-log">Grocify</h2>
+                <ul>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Service</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-straight">
+                <h3>Help</h3>
+                <ul>
+                    <li><a href="#">Customer Support</a></li>
+                    <li><a href="#">Delivery Details</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-straight">
+                <h3>Get connected</h3>
+                <p>Join the conversation on social<br>media and stay connected with our<br>
+                    latest products and services.</p>
+                    <div class="social-media">
+                        <a href="#"><img src="./images/X.png" alt="x"></a>
+                        <a href="#"><img src="./images/facebook.png" alt="facebook"></a>
+                        <a href="#"><img src="./images/instagram.png" alt="instagram"></a>
+                    </div>
+            </div>
+            <div class="footer-straight">
+                <h3>Stay informed</h3>
+                <p>Subscribe to our notification<br>to receive updates
+                    of new<br>products and services.</p>
+                <a href="#" class="subs-link">Subscribe</a>
+            </div>
+        </div>
+
+        <div class="footer-down">
+            <p>
+                <a href="#">Privacy Policy</a> |
+                <a href="#">Terms of use</a> |
+                <a href="#">Refund Policy</a>
+            </p>
+        </div>
+
+    </footer>
+    <div id="cart-modal" class="cart-modal">
+  <div class="cart-content">
+    <button class="close-cart">&times;</button>
+    <h2>Your Cart</h2>
+    <div id="cart-items"></div>
+    <div class="cart-footer">
+      <p><strong>Total:</strong> <span id="cart-total">GHS0.00</span></p>
+      <button id="checkout-btn">Checkout</button>
+    </div>
+  </div>
+</div>
+</div>
+
+
+<!-- ABOUT MODAL -->
+<div class="about-modal" id="aboutModal">
+  <div class="about-content">
+    <button class="about-close" id="aboutClose">&times;</button>
+    <h2>About Grocify</h2>
+    <p>
+      Grocify is your trusted online grocery store, providing fresh,<br>quality, and affordable items 
+      delivered straight to your doorstep.<br>We make shopping easier, faster, and more convenient for everyone.
+    </p>
+    <button class="get-started" id="getStarted">Get Started</button>
+  </div>
+    <script src="index.js"></script>
 </body>
 </html>

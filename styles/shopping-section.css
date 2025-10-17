@@ -1,0 +1,250 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.shop-section {
+    text-align: center;
+    padding: 2rem;
+    background: #ffffff;
+    line-height: 1.5;
+}
+
+.shop-heading {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    font-weight: 600;
+}
+
+.shop-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,
+    minmax(14rem, 1fr));
+    gap: 2rem;
+    justify-items: center;
+}
+
+.shop-card {
+    border-radius: 1.5rem;
+    background: #ffffff;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+    padding: 1rem;
+    width: 100%;
+    max-width: 16rem;
+    transition: transform 0.3s ease;
+}
+
+.shop-card:hover {
+    transform: scale(1.05);
+}
+
+.shop-card img {
+    width: 6rem;
+    height: 6rem;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.shop-card:hover img {
+    transform: scale(1.05);
+}
+
+.shop-card h4 {
+    margin-top: 1rem;
+    font-size: 1.2rem;
+}
+
+.shop-card p {
+    color: #898080;
+    margin: 0.5rem 0 1rem;
+}
+
+.qty-box {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    justify-content: center;
+    margin-bottom: 1rem;
+}
+
+.qty-box button {
+    font-weight: bold;
+    background: #fbfbfb;
+    border: 0.1rem solid #ffb804;
+    padding: 0.4rem 0.8rem;
+    font-size: 1rem;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.qty-box button:hover {
+    background: #ccc;
+}
+
+.qty-count {
+    color: #ffffff;
+    border: 0.1rem solid #ffb804;
+    border-radius: 0.5rem;
+    padding: 0.4rem 0.8rem;
+    background: rgb(7, 201, 7);;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.qty-count:hover {
+    color: rgb(10, 159, 32);
+    background:#ffffff;
+}
+
+.btn-cart {
+    background: rgb(7, 201, 7);
+    color: #ffffff;
+    border: none;
+    border-radius: 0.5rem;
+    padding: 0.5rem 1rem;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    justify-content: center;
+    margin: 0 auto;
+
+}
+
+.btn-cart:hover {
+    background: #166908;
+}
+
+.btn-cart img {
+    width: 1.2rem;
+    height: 1.2rem;
+    border: none;
+    vertical-align: middle;
+    background: transparent;
+}
+.see-more-wrapper {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.btn-see {
+  background-color: #3d783a;
+  color: #fff;
+  border: none;
+  padding: 0.8rem 2rem;
+  font-size: 1.1rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn-see:hover {
+  background-color: #2f5f2c;
+  transform: scale(1.05);
+}
+
+.cart-display {
+    margin-top: 2rem;
+    text-align: left;
+    max-width: 40rem;
+    margin-inline: auto;
+}
+
+.floating-cart {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    background: #00a000;
+    padding: 0.8rem;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.2);
+}
+
+.floating-cart:hover {
+    transform: scale(1.1);
+}
+
+.floating-cart img {
+    width: 2rem;
+    height: 2rem;
+}
+
+.carts-count {
+    position: absolute;
+    top: -0.3rem;
+    right: -0.3rem;
+    background: #e74c3c;
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 50%;
+    padding: 0.2rem 0.5rem;
+}
+
+@media(max-width: 48rem) {
+    .shop-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    .shop-card {
+        max-width: 20rem;
+    }
+    .floating-cart {
+        bottom: 2.6rem;
+        right: 1.5rem;
+    }
+    .btn-see {
+        margin-top: 3rem;
+    }
+}
+
+@media(min-width: 48rem) and (max-width: 64rem) {
+    .shop-grid {
+        grid-template-columns: repeat(2fr, 1fr);
+    }
+    .shop-card img {
+        width: 7rem;
+        height: 7rem;
+    }
+    .btn-see {
+        margin-top: 2.5rem;
+    }
+}
+
+@media(min-width: 64.1rem) {
+    .shop-grid {
+        grid-template-columns: repeat(4fr, 1fr);
+    }
+    .btn-see {
+        margin-top: 2rem;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
